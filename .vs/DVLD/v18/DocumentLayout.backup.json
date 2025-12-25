@@ -1,0 +1,152 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ahmed\\source\\repos\\DVLD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{19B716CE-316D-4A57-9570-705AB527ACFA}|Solution Items{19B716CE-316D-4A57-9570-705AB527ACFA}|C:\\Users\\Ahmed\\source\\repos\\DVLD\\Git.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{19B716CE-316D-4A57-9570-705AB527ACFA}|Solution Items{19B716CE-316D-4A57-9570-705AB527ACFA}|solutionrelative:Git.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F9ECA8-3CF9-444E-B8DA-BC62ABF2050B}|MYDVLD\\DVLDForms.csproj|c:\\users\\ahmed\\source\\repos\\dvld\\mydvld\\ctrls\\ctrlpersoninfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F9ECA8-3CF9-444E-B8DA-BC62ABF2050B}|MYDVLD\\DVLDForms.csproj|solutionrelative:mydvld\\ctrls\\ctrlpersoninfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F9ECA8-3CF9-444E-B8DA-BC62ABF2050B}|MYDVLD\\DVLDForms.csproj|C:\\Users\\Ahmed\\source\\repos\\DVLD\\mydvld\\ctrls\\ctrllicenseinfowithfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F9ECA8-3CF9-444E-B8DA-BC62ABF2050B}|MYDVLD\\DVLDForms.csproj|solutionrelative:mydvld\\ctrls\\ctrllicenseinfowithfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F9ECA8-3CF9-444E-B8DA-BC62ABF2050B}|MYDVLD\\DVLDForms.csproj|C:\\Users\\Ahmed\\source\\repos\\DVLD\\mydvld\\ctrls\\ctrlfindperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F9ECA8-3CF9-444E-B8DA-BC62ABF2050B}|MYDVLD\\DVLDForms.csproj|solutionrelative:mydvld\\ctrls\\ctrlfindperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F9ECA8-3CF9-444E-B8DA-BC62ABF2050B}|MYDVLD\\DVLDForms.csproj|C:\\Users\\Ahmed\\source\\repos\\DVLD\\mydvld\\ctrls\\ctrlapplicationbasicinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F9ECA8-3CF9-444E-B8DA-BC62ABF2050B}|MYDVLD\\DVLDForms.csproj|solutionrelative:mydvld\\ctrls\\ctrlapplicationbasicinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F9ECA8-3CF9-444E-B8DA-BC62ABF2050B}|MYDVLD\\DVLDForms.csproj|C:\\Users\\Ahmed\\source\\repos\\DVLD\\mydvld\\ctrls\\ctrl drivinglicenseapplicationinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F9ECA8-3CF9-444E-B8DA-BC62ABF2050B}|MYDVLD\\DVLDForms.csproj|solutionrelative:mydvld\\ctrls\\ctrl drivinglicenseapplicationinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2F9ECA8-3CF9-444E-B8DA-BC62ABF2050B}|MYDVLD\\DVLDForms.csproj|C:\\Users\\Ahmed\\source\\repos\\DVLD\\mydvld\\clsglobal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2F9ECA8-3CF9-444E-B8DA-BC62ABF2050B}|MYDVLD\\DVLDForms.csproj|solutionrelative:mydvld\\clsglobal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Git.gitignore",
+              "DocumentMoniker": "C:\\Users\\Ahmed\\source\\repos\\DVLD\\Git.gitignore",
+              "RelativeDocumentMoniker": "Git.gitignore",
+              "ToolTip": "C:\\Users\\Ahmed\\source\\repos\\DVLD\\Git.gitignore",
+              "RelativeToolTip": "Git.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-25T22:53:26.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ctrlPersonInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed\\source\\repos\\DVLD\\MYDVLD\\ctrls\\ctrlPersonInfo.cs",
+              "RelativeDocumentMoniker": "MYDVLD\\ctrls\\ctrlPersonInfo.cs",
+              "ToolTip": "C:\\Users\\Ahmed\\source\\repos\\DVLD\\MYDVLD\\ctrls\\ctrlPersonInfo.cs",
+              "RelativeToolTip": "MYDVLD\\ctrls\\ctrlPersonInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T22:40:36.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ctrlLicenseInfoWithFilter.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed\\source\\repos\\DVLD\\MYDVLD\\ctrls\\ctrlLicenseInfoWithFilter.cs",
+              "RelativeDocumentMoniker": "MYDVLD\\ctrls\\ctrlLicenseInfoWithFilter.cs",
+              "ToolTip": "C:\\Users\\Ahmed\\source\\repos\\DVLD\\MYDVLD\\ctrls\\ctrlLicenseInfoWithFilter.cs",
+              "RelativeToolTip": "MYDVLD\\ctrls\\ctrlLicenseInfoWithFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T22:40:34.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ctrlFindPerson.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed\\source\\repos\\DVLD\\MYDVLD\\ctrls\\ctrlFindPerson.cs",
+              "RelativeDocumentMoniker": "MYDVLD\\ctrls\\ctrlFindPerson.cs",
+              "ToolTip": "C:\\Users\\Ahmed\\source\\repos\\DVLD\\MYDVLD\\ctrls\\ctrlFindPerson.cs",
+              "RelativeToolTip": "MYDVLD\\ctrls\\ctrlFindPerson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T22:40:32.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ctrlApplicationBasicInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed\\source\\repos\\DVLD\\MYDVLD\\ctrls\\ctrlApplicationBasicInfo.cs",
+              "RelativeDocumentMoniker": "MYDVLD\\ctrls\\ctrlApplicationBasicInfo.cs",
+              "ToolTip": "C:\\Users\\Ahmed\\source\\repos\\DVLD\\MYDVLD\\ctrls\\ctrlApplicationBasicInfo.cs",
+              "RelativeToolTip": "MYDVLD\\ctrls\\ctrlApplicationBasicInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T22:40:30.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ctrl DrivingLicenseApplicationInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed\\source\\repos\\DVLD\\MYDVLD\\ctrls\\ctrl DrivingLicenseApplicationInfo.cs",
+              "RelativeDocumentMoniker": "MYDVLD\\ctrls\\ctrl DrivingLicenseApplicationInfo.cs",
+              "ToolTip": "C:\\Users\\Ahmed\\source\\repos\\DVLD\\MYDVLD\\ctrls\\ctrl DrivingLicenseApplicationInfo.cs",
+              "RelativeToolTip": "MYDVLD\\ctrls\\ctrl DrivingLicenseApplicationInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T22:40:26.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "clsGlobal.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed\\source\\repos\\DVLD\\MYDVLD\\clsGlobal.cs",
+              "RelativeDocumentMoniker": "MYDVLD\\clsGlobal.cs",
+              "ToolTip": "C:\\Users\\Ahmed\\source\\repos\\DVLD\\MYDVLD\\clsGlobal.cs",
+              "RelativeToolTip": "MYDVLD\\clsGlobal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T22:39:38.526Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
